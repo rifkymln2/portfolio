@@ -84,3 +84,58 @@ document.querySelectorAll('[data-tooltip]').forEach(element => {
     }, { once: true });
   });
 });
+
+// Pastikan hanya ada satu deklarasi testimonials
+const testimonials = document.querySelectorAll('.testimonial');
+const prevBtn = document.querySelector('.prev-testimonial');
+const nextBtn = document.querySelector('.next-testimonial');
+let currentTestimonial = 0;
+
+function showTestimonial(index) {
+  testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+  testimonials[index].classList.add('active');
+  currentTestimonial = index;
+}
+
+// Event listeners
+prevBtn.addEventListener('click', () => {
+  let newIndex = currentTestimonial - 1;
+  if (newIndex < 0) newIndex = testimonials.length - 1;
+  showTestimonial(newIndex);
+});
+
+nextBtn.addEventListener('click', () => {
+  let newIndex = currentTestimonial + 1;
+  if (newIndex >= testimonials.length) newIndex = 0;
+  showTestimonial(newIndex);
+});
+
+// Auto-rotate
+const testimonialInterval = setInterval(() => {
+  let newIndex = currentTestimonial + 1;
+  if (newIndex >= testimonials.length) newIndex = 0;
+  showTestimonial(newIndex);
+}, 5000);
+
+// Inisialisasi
+showTestimonial(0);
+
+
+document.addEventListener('DOMContentLoaded', function() {
+  const profileImg = document.querySelector('.profile img');
+  
+  profileImg.onerror = function() {
+    this.style.display = 'none';
+    const profileDiv = this.parentElement;
+    profileDiv.style.background = '#3498db';
+    profileDiv.style.color = 'white';
+    profileDiv.style.display = 'flex';
+    profileDiv.style.alignItems = 'center';
+    profileDiv.style.justifyContent = 'center';
+    profileDiv.style.fontSize = '2rem';
+    profileDiv.textContent = 'RK';
+  };
+  
+  // Preload gambar
+  profileImg.src = profileImg.src + '?' + new Date().getTime();
+});

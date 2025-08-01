@@ -30,7 +30,6 @@
           <a href="#"><i class="fab fa-linkedin"></i></a>
           <a href="https://www.instagram.com/rifkyyml_?igsh=MTdvMG81bWhldWgxcw=="><i class="fab fa-instagram"></i></a>
         </div>
-        <a href="logout.php" class="logout-btn">Logout</a>
       </div>
     </div>
   </header>
@@ -97,15 +96,17 @@
       <div class="project-list">
         <div class="project-card" data-aos="flip-up">
           <div class="project-image"></div>
-          <h3>Website Toko Online</h3>
-          <p>Website e-commerce sederhana dengan sistem login dan manajemen produk.</p>
-          <a href="#" class="project-link">Lihat Proyek <i class="fas fa-arrow-right"></i></a>
+          <img src="todo-ilst.png" alt="Website todo-ilst" onerror="this.style.display='none'">
+          <h3>Website To Do-List</h3>
+          <p>Website to do-list sederhana dengan desain yang simple dan elegan.</p>
+          <a href="project-1/index.html" class="project-link">Lihat Proyek <i class="fas fa-arrow-right"></i></a>
         </div>
         <div class="project-card" data-aos="flip-up" data-aos-delay="100">
           <div class="project-image"></div>
+          <img src="landing-page.png" alt="Website Landing Page" onerror="this.style.display='none'">
           <h3>Landing Page</h3>
           <p>Halaman promosi produk dengan desain responsif.</p>
-          <a href="#" class="project-link">Lihat Proyek <i class="fas fa-arrow-right"></i></a>
+          <a href="project-2/index.html" class="project-link">Lihat Proyek <i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
     </div>
@@ -273,45 +274,6 @@
       });
     });
 
-    // Testimonial slider
-    const testimonials = document.querySelectorAll('.testimonial');
-    const prevBtn = document.querySelector('.prev-testimonial');
-    const nextBtn = document.querySelector('.next-testimonial');
-    let currentTestimonial = 0;
-
-    function showTestimonial(index) {
-      testimonials.forEach(testimonial => testimonial.classList.remove('active'));
-      testimonials[index].classList.add('active');
-      
-      // Animate testimonial change
-      gsap.from(testimonials[index], {
-        duration: 0.5,
-        x: index > currentTestimonial ? 100 : -100,
-        opacity: 0
-      });
-      
-      currentTestimonial = index;
-    }
-
-    prevBtn.addEventListener('click', function() {
-      let newIndex = currentTestimonial - 1;
-      if (newIndex < 0) newIndex = testimonials.length - 1;
-      showTestimonial(newIndex);
-    });
-
-    nextBtn.addEventListener('click', function() {
-      let newIndex = currentTestimonial + 1;
-      if (newIndex >= testimonials.length) newIndex = 0;
-      showTestimonial(newIndex);
-    });
-
-    // Auto-rotate testimonials
-    setInterval(() => {
-      let newIndex = currentTestimonial + 1;
-      if (newIndex >= testimonials.length) newIndex = 0;
-      showTestimonial(newIndex);
-    }, 5000);
-
     // Animated counter for stats
     function animateCounters() {
       const statItems = document.querySelectorAll('.stat-item');
@@ -373,6 +335,6 @@
     });
   </script>
 
-  <script src="script.js"></script>
+  <script src="script-1.js"></script>
 </body>
 </html>

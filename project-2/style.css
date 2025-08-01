@@ -1,0 +1,154 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f8ff; /* Light blue background */
+    color: #333;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Header styling */
+header {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b); /* Gradient background for header */
+    color: white;
+    padding: 30px;
+    text-align: center;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 2.5em;
+    letter-spacing: 2px;
+}
+
+/* Styling for the paragraph */
+p {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Button styling */
+button {
+    background: #4CAF50; /* Green color */
+    color: white;
+    font-size: 1.1em;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a049; /* Darker green on hover */
+    transform: scale(1.1); /* Slight grow effect */
+}
+
+/* Toggle mode button */
+#toggle-mode {
+    background: #ff6347; /* Tomato color */
+}
+
+#toggle-mode:hover {
+    background-color: #e5533d; /* Darker tomato color */
+}
+
+/* Form container styling */
+#contact-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin-top: 20px;
+}
+
+/* Input and textarea styling */
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+/* Focus effect on input and textarea */
+input[type="text"]:focus, textarea:focus {
+    border-color: #ff7e5f; /* Border turns pink when focused */
+    outline: none;
+}
+
+/* Button inside form */
+form button {
+    background: #ff7e5f; /* Pink color */
+    padding: 12px;
+    border-radius: 5px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background-color: #ff6347; /* Tomato color */
+}
+
+/* Form result text styling */
+#form-result {
+    font-size: 1.2em;
+    margin-top: 20px;
+    color: #4CAF50; /* Green color for success message */
+    font-weight: bold;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    background: #333;
+    color: white;
+}
+
+body.dark-mode header {
+    background: linear-gradient(45deg, #4e73df, #2e59d9); /* Darker gradient for dark mode */
+}
+
+body.dark-mode button {
+    background: #1d9a6c; /* Darker green */
+}
+
+body.dark-mode button:hover {
+    background-color: #1c8b5f;
+}
+
+body.dark-mode #toggle-mode {
+    background: #ff4757; /* Red for dark mode toggle */
+}
+
+body.dark-mode #toggle-mode:hover {
+    background-color: #e74c3c;
+}
+
+body.dark-mode input[type="text"], body.dark-mode textarea {
+    background-color: #444;
+    border: 1px solid #555;
+    color: white;
+}
+
+body.dark-mode input[type="text"]:focus, body.dark-mode textarea:focus {
+    border-color: #ff7e5f;
+}
